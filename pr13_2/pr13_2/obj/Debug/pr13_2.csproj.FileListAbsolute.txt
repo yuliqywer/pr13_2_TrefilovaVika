@@ -1,0 +1,10 @@
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\bin\Debug\pr13_2.exe.config
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\bin\Debug\pr13_2.exe
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\bin\Debug\pr13_2.pdb
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.Form1.resources
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.exe
+C:\Users\Пользователь\Desktop\pr13_2\pr13_2\obj\Debug\pr13_2.pdb
